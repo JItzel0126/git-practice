@@ -1,3 +1,7 @@
 def embedding():
     print("call gpt")
     print("save embedding")
+
+def embed_api(text):
+    vec = emved(text)
+    return {'vector' : vec, 'dim': len(vec)}
