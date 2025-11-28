@@ -8,7 +8,7 @@ def add_all_commit():
     print('git commit')
 
 def add_all_commit_message_option(message):
-    pirnt(f'git commit -m {message}')
+    print(f'git commit -m {message}')
 
 def add_ignore():
     add_to_stage('.gitignore')
