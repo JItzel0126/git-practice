@@ -5,3 +5,6 @@ def embedding():
 def embed_api(text):
     vec = emved(text)
     return {'vector' : vec, 'dim': len(vec)}
+
+def embed(text):
+    return f'embedded external {text}'
